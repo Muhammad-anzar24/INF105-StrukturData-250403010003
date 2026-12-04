@@ -36,11 +36,12 @@ Hasil perhitungan:
 - Video_Demo.mp4 = 15.000 KB
 
 **Total ukuran direktori = 18.000 KB**
-
+![Hasil Eksekusi Program](screenshots/hasil_program.png)
 ### 6. Hasil Pengujian
 Seluruh 4 pengujian otomatis berhasil dijalankan.
 
 Hasil: `Ran 4 tests — OK`
+![Hasil Unit Test](screenshots/hasil_testing.png)
 
 ### 7. Analisis
 
