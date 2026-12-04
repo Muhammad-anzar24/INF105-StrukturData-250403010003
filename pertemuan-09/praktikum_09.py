@@ -151,6 +151,12 @@ def calculate_total_size(node):
 
 # Menjalankan program
 if __name__ == "__main__":
+    print("\nStruktur Pohon:")
+    print("      A")
+    print("     / \\")
+    print("    B   C")
+    print("   / \\   \\")
+    print("  D   E   F")
 
     tree = BinaryTree('A')
 
